@@ -1,0 +1,29 @@
+PLAN BÍBLICO — APLICACIÓN WEB INSTALABLE (PWA)
+
+CONTENIDO
+- index.html: el plan y su progreso inicial.
+- manifest.webmanifest: datos para instalar la aplicación.
+- sw.js: caché para uso sin conexión.
+- icon-*.png: iconos de la aplicación.
+
+PUBLICACIÓN GRATUITA CON GITHUB PAGES
+1. Entra en https://github.com y crea una cuenta si no tienes una.
+2. Crea un repositorio nuevo. Por ejemplo: plan-biblico
+3. Sube TODOS los archivos de esta carpeta a la raíz del repositorio.
+4. En el repositorio, entra en Settings > Pages.
+5. En "Build and deployment", elige "Deploy from a branch".
+6. Selecciona la rama "main" y la carpeta "/ (root)"; guarda.
+7. Espera a que GitHub Pages publique la dirección que aparecerá en esa sección.
+8. Abre esa dirección desde el celular.
+
+INSTALAR
+- Android (Chrome): abre la página publicada, menú ⋮ > "Instalar aplicación" o "Agregar a pantalla principal".
+- iPhone (Safari): abre la página publicada, botón Compartir > "Añadir a pantalla de inicio".
+
+USO SIN INTERNET
+Abre la aplicación una vez con conexión para que se guarden los archivos. Después de eso, podrá abrirse sin conexión desde el icono instalado.
+
+IMPORTANTE SOBRE EL PROGRESO
+El progreso se guarda localmente en el navegador/dispositivo. No se sincroniza automáticamente entre el computador y el celular. Para trasladarlo, usa "Guardar respaldo" en un dispositivo y "Restaurar respaldo" en el otro. Conserva siempre una copia del JSON.
+
+Si actualizas el HTML en el futuro, sube los archivos nuevos al mismo repositorio. La caché se renovará al activar la nueva versión del service worker.
